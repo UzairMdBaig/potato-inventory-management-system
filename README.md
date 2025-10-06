@@ -15,6 +15,8 @@ Both services are containerized with Docker and orchestrated using Docker Compos
 - 🧹 Fully containerized setup for easy deployment via Docker Compose.
 - 🌐 CORS-enabled backend for seamless communication with the React frontend.
 
+---
+
 ## 📂 Project Structure (Highlighting important files/ folders)
 
 ```plaintext
@@ -140,6 +142,6 @@ Deletes a specific inventory entry based on its index.
 
 ## 📄 Pages Overview
 
-**Home.jsx** — Landing page with navigation to Uploader and Inventory.
-**ImageClickUploader.jsx** — Handles video upload, frame preview, point selection, and upload action.
-**Inventory.jsx** — Displays logged potato counts, timestamps, and delete functionality.
+- **Home.jsx** — Landing page with navigation to Uploader and Inventory.
+- **ImageClickUploader.jsx** — Handles video upload, frame preview, point selection, and upload action.
+- **Inventory.jsx** — Displays logged potato counts, timestamps, and delete functionality.
