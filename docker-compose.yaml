@@ -1,0 +1,14 @@
+services:
+  backend:
+    build: ./API
+    container_name: API_pm
+    expose:
+      - "8000"
+
+  frontend:
+    build: ./frontend
+    container_name: frontend_pm
+    ports:
+      - "75:75"
+    depends_on:
+      - backend
